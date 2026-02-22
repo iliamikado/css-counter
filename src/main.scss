@@ -1,0 +1,64 @@
+$bg-gradient: linear-gradient(135deg, #667eea, #764ba2);
+$card-bg: rgba(255, 255, 255, 0.1);
+$glass-border: rgba(255, 255, 255, 0.2);
+$text-color: #ffffff;
+$accent: #ffd166;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: $bg-gradient;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: $text-color;
+}
+
+.card {
+    padding: 60px;
+    border-radius: 20px;
+    background: $card-bg;
+    border: 1px solid $glass-border;
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-8px);
+        box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+    }
+}
+
+.counter {
+    padding: 20px 50px;
+    border-radius: 50px;
+    border: none;
+
+    background: $accent;
+    color: #333;
+    font-weight: 600;
+    font-size: 1.2rem;
+
+    transition: all 0.25s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+    &:hover {
+        cursor: pointer;
+        transform: scale(1.08);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+    }
+}
